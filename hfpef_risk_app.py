@@ -360,7 +360,7 @@ def main() -> None:
         layout='wide',
     )
     st.title('HFpEF 风险预测平台（Random Forest）')
-    st.markdown('**纪芳杰**  |  天津医科大学')
+    #st.markdown('**纪芳杰**  |  天津医科大学')
     st.caption('基于重新纳入 E/e′ 的回顾性数据库训练，输入 10 个关键特征，输出 Event 风险概率、固定 0.5 阈值判断、分层和解释图谱。')
 
     context = load_context()
